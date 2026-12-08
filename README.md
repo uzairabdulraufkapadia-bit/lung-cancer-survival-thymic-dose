@@ -45,14 +45,14 @@ So I built this project to teach myself both.
 
 **First, the overall picture.**
 
-![Overall survival](images/overall_survival.png)
+![Overall survival](overall_survival.png)
 
 - 373 of the 422 patients died during follow-up. 49 were still alive when follow-up ended. I kept them in, because they still tell us they lived *at least* that long. This is called **censoring**.
 - Half of the patients had died by **18 months**. This is the **median survival**.
 
 **Then, does cancer stage matter?** I expected early-stage (Stage I) patients to live much longer.
 
-![Survival by stage](images/survival_by_stage.png)
+![Survival by stage](survival_by_stage.png)
 
 They did not. All four stage curves overlapped, and the log-rank test confirmed there was no clear difference (p = 0.77).
 
@@ -93,7 +93,7 @@ Stage I patients were about **8 years older**. Early-stage lung cancer is usuall
 - Heart or lung disease makes thymic dose more harmful.
 - Immunotherapy helps more when the thymus is healthy.
 
-![Simulation results](images/simulation_results.png)
+![Simulation results](simulation_results.png)
 
 **What happened**
 
