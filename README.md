@@ -2,7 +2,7 @@
 
 **A personal practice project, built out of curiosity**
 
-Muhammad Uzair Abdul Rauf Kapadia · BE Biomedical Engineering, Salim Habib University, Karachi · December 2026
+Muhammad Uzair Abdul Rauf Kapadia · BE Biomedical Engineering, Salim Habib University, Karachi
 
 ---
 
